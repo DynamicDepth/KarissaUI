@@ -1,0 +1,247 @@
+{
+  "subject": "ELA",
+  "grade": 6,
+  "standards": "Missouri Learning Standards - Grade 6 English Language Arts",
+  "questions": [
+    {
+      "question": "What is the theme of a story?",
+      "options": ["The main message or lesson", "The setting", "The main character", "The plot summary"],
+      "correct": 0,
+      "explanation": "Theme is the central message, moral, or life lesson that the author wants readers to understand.",
+      "difficulty": 1,
+      "topic": "Reading Literature"
+    },
+    {
+      "question": "What does it mean to make an inference?",
+      "options": ["Use clues to figure something out", "Copy text exactly", "Read aloud", "Summarize a story"],
+      "correct": 0,
+      "explanation": "Making an inference means using text evidence plus your own knowledge to draw conclusions the author doesn't state directly.",
+      "difficulty": 1,
+      "topic": "Reading Comprehension"
+    },
+    {
+      "question": "Which sentence is written correctly?",
+      "options": ["She runs quickly to school.", "She run quickly to school.", "Her runs quickly to school.", "She running quickly to school."],
+      "correct": 0,
+      "explanation": "The subject 'She' requires the verb form 'runs' (third person singular present tense).",
+      "difficulty": 1,
+      "topic": "Grammar"
+    },
+    {
+      "question": "What is a noun?",
+      "options": ["A person, place, thing, or idea", "An action word", "A describing word", "A connecting word"],
+      "correct": 0,
+      "explanation": "Nouns name people (teacher), places (school), things (book), or ideas (happiness).",
+      "difficulty": 1,
+      "topic": "Grammar"
+    },
+    {
+      "question": "What is the purpose of a narrative essay?",
+      "options": ["To tell a story", "To persuade the reader", "To explain facts", "To compare things"],
+      "correct": 0,
+      "explanation": "Narrative writing tells a story, usually with characters, a setting, and a sequence of events.",
+      "difficulty": 1,
+      "topic": "Writing"
+    },
+    {
+      "question": "Which word is a verb?",
+      "options": ["Jump", "Beautiful", "Quickly", "Happiness"],
+      "correct": 0,
+      "explanation": "Verbs are action words (jump, run, think) or state of being words (is, are, was).",
+      "difficulty": 1,
+      "topic": "Grammar"
+    },
+    {
+      "question": "What is point of view in a story?",
+      "options": ["Who tells the story", "Where the story happens", "When the story happens", "Why events occur"],
+      "correct": 0,
+      "explanation": "Point of view refers to the narrator's perspective - first person (I), second person (you), or third person (he/she/they).",
+      "difficulty": 2,
+      "topic": "Reading Literature"
+    },
+    {
+      "question": "Which sentence uses correct punctuation?",
+      "options": ["What's your favorite color?", "Whats your favorite color.", "what's your favorite color", "Whats your favorite color?"],
+      "correct": 0,
+      "explanation": "Questions need a question mark, contractions need apostrophes (what's), and sentences start with capitals.",
+      "difficulty": 1,
+      "topic": "Grammar"
+    },
+    {
+      "question": "What is a synonym for 'happy'?",
+      "options": ["Joyful", "Sad", "Angry", "Tired"],
+      "correct": 0,
+      "explanation": "Synonyms are words with similar meanings. Joyful means the same as happy.",
+      "difficulty": 1,
+      "topic": "Vocabulary"
+    },
+    {
+      "question": "What does 'summarize' mean?",
+      "options": ["Give main points briefly", "Add more details", "Copy word for word", "Change the meaning"],
+      "correct": 0,
+      "explanation": "To summarize means to restate the most important ideas in a shorter form using your own words.",
+      "difficulty": 1,
+      "topic": "Reading Comprehension"
+    },
+    {
+      "question": "What is an antonym?",
+      "options": ["A word with opposite meaning", "A word with same meaning", "A describing word", "A connecting word"],
+      "correct": 0,
+      "explanation": "Antonyms are words with opposite meanings, like hot/cold or happy/sad.",
+      "difficulty": 1,
+      "topic": "Vocabulary"
+    },
+    {
+      "question": "What is the setting of a story?",
+      "options": ["When and where it takes place", "The main character", "The problem to solve", "The ending"],
+      "correct": 0,
+      "explanation": "Setting includes both the time (when) and place (where) a story occurs.",
+      "difficulty": 1,
+      "topic": "Reading Literature"
+    },
+    {
+      "question": "Which sentence contains a simile?",
+      "options": ["She ran like the wind.", "She ran very fast.", "She was the wind.", "She ran yesterday."],
+      "correct": 0,
+      "explanation": "A simile compares two things using 'like' or 'as.' 'Like the wind' compares her speed to wind.",
+      "difficulty": 2,
+      "topic": "Figurative Language"
+    },
+    {
+      "question": "What is a metaphor?",
+      "options": ["A direct comparison without like or as", "A comparison using like", "An exaggeration", "A repeated sound"],
+      "correct": 0,
+      "explanation": "A metaphor directly states something IS something else: 'Life is a journey' (not 'like a journey').",
+      "difficulty": 2,
+      "topic": "Figurative Language"
+    },
+    {
+      "question": "What is the main idea of a paragraph?",
+      "options": ["The most important point", "The first sentence", "Every detail mentioned", "The author's name"],
+      "correct": 0,
+      "explanation": "The main idea is the central point the paragraph is making, often supported by details.",
+      "difficulty": 1,
+      "topic": "Reading Comprehension"
+    },
+    {
+      "question": "Which word is an adjective?",
+      "options": ["Tall", "Quickly", "Jump", "And"],
+      "correct": 0,
+      "explanation": "Adjectives describe nouns. 'Tall' describes a noun (a tall building, a tall person).",
+      "difficulty": 1,
+      "topic": "Grammar"
+    },
+    {
+      "question": "What is alliteration?",
+      "options": ["Repeating the same beginning sound", "Rhyming words", "A type of poem", "A long sentence"],
+      "correct": 0,
+      "explanation": "Alliteration is the repetition of initial consonant sounds: 'Peter Piper picked a peck of pickled peppers.'",
+      "difficulty": 2,
+      "topic": "Figurative Language"
+    },
+    {
+      "question": "What is the purpose of an informative essay?",
+      "options": ["To explain or teach about a topic", "To tell a story", "To persuade the reader", "To entertain"],
+      "correct": 0,
+      "explanation": "Informative writing presents facts and information to educate the reader about a topic.",
+      "difficulty": 1,
+      "topic": "Writing"
+    },
+    {
+      "question": "Which word is an adverb?",
+      "options": ["Quickly", "Quick", "Quickness", "Quicken"],
+      "correct": 0,
+      "explanation": "Adverbs modify verbs, adjectives, or other adverbs. 'Quickly' describes how an action is done.",
+      "difficulty": 2,
+      "topic": "Grammar"
+    },
+    {
+      "question": "What is a thesis statement?",
+      "options": ["The main argument of an essay", "The title", "A quote from someone", "The conclusion"],
+      "correct": 0,
+      "explanation": "A thesis statement presents the main argument or central claim that an essay will support.",
+      "difficulty": 2,
+      "topic": "Writing"
+    },
+    {
+      "question": "What is personification?",
+      "options": ["Giving human qualities to non-human things", "Comparing with like or as", "An extreme exaggeration", "A repeated sound"],
+      "correct": 0,
+      "explanation": "Personification gives human traits to animals or objects: 'The wind whispered through the trees.'",
+      "difficulty": 2,
+      "topic": "Figurative Language"
+    },
+    {
+      "question": "Which sentence is a compound sentence?",
+      "options": ["I ran, and she walked.", "I ran to the store.", "Running is fun.", "The big red ball."],
+      "correct": 0,
+      "explanation": "A compound sentence has two independent clauses joined by a conjunction (and, but, or).",
+      "difficulty": 2,
+      "topic": "Grammar"
+    },
+    {
+      "question": "What is the conflict in a story?",
+      "options": ["The problem or struggle", "The main character", "The setting", "The ending"],
+      "correct": 0,
+      "explanation": "Conflict is the problem or struggle that drives the plot, such as person vs. person or person vs. nature.",
+      "difficulty": 1,
+      "topic": "Reading Literature"
+    },
+    {
+      "question": "What does 'context clues' mean?",
+      "options": ["Words around an unknown word that help define it", "The dictionary definition", "The title of the book", "The author's biography"],
+      "correct": 0,
+      "explanation": "Context clues are surrounding words and sentences that help you figure out an unfamiliar word's meaning.",
+      "difficulty": 1,
+      "topic": "Vocabulary"
+    },
+    {
+      "question": "What is hyperbole?",
+      "options": ["An extreme exaggeration", "A comparison using like", "Giving human traits to objects", "Repeating sounds"],
+      "correct": 0,
+      "explanation": "Hyperbole is deliberate exaggeration for effect: 'I've told you a million times!'",
+      "difficulty": 2,
+      "topic": "Figurative Language"
+    },
+    {
+      "question": "Which sentence uses the correct form of 'their/there/they're'?",
+      "options": ["They're going to the park.", "Their going to the park.", "There going to the park.", "Thier going to the park."],
+      "correct": 0,
+      "explanation": "They're = they are. Their = belonging to them. There = a place.",
+      "difficulty": 2,
+      "topic": "Grammar"
+    },
+    {
+      "question": "What is the climax of a story?",
+      "options": ["The turning point or most exciting moment", "The beginning", "The ending", "The setting"],
+      "correct": 0,
+      "explanation": "The climax is the peak of tension, the turning point where the conflict reaches its highest intensity.",
+      "difficulty": 2,
+      "topic": "Reading Literature"
+    },
+    {
+      "question": "What is a prefix?",
+      "options": ["Letters added to the beginning of a word", "Letters added to the end", "The root of a word", "A type of sentence"],
+      "correct": 0,
+      "explanation": "Prefixes are added before a root word to change its meaning (un- + happy = unhappy).",
+      "difficulty": 1,
+      "topic": "Vocabulary"
+    },
+    {
+      "question": "What does the prefix 'un-' mean?",
+      "options": ["Not", "Again", "Before", "After"],
+      "correct": 0,
+      "explanation": "The prefix 'un-' means 'not' or 'opposite of': unhappy = not happy, undo = reverse doing.",
+      "difficulty": 1,
+      "topic": "Vocabulary"
+    },
+    {
+      "question": "What is the resolution of a story?",
+      "options": ["How the problem is solved", "The beginning", "The conflict", "The setting"],
+      "correct": 0,
+      "explanation": "The resolution is the part of the story where conflicts are resolved and loose ends are tied up.",
+      "difficulty": 1,
+      "topic": "Reading Literature"
+    }
+  ]
+}

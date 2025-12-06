@@ -1,0 +1,247 @@
+{
+  "subject": "STEM",
+  "grade": 6,
+  "standards": "Missouri Learning Standards - Grade 6 STEM/Engineering",
+  "questions": [
+    {
+      "question": "What is the first step in the engineering design process?",
+      "options": ["Identify the problem", "Build a prototype", "Test the solution", "Share results"],
+      "correct": 0,
+      "explanation": "Engineers must first clearly understand the problem they're trying to solve before designing solutions.",
+      "difficulty": 1,
+      "topic": "Engineering Design Process"
+    },
+    {
+      "question": "What is a prototype?",
+      "options": ["A working model to test a design", "The final product", "A written plan", "A type of robot"],
+      "correct": 0,
+      "explanation": "A prototype is an early model of a product used to test and improve the design before final production.",
+      "difficulty": 1,
+      "topic": "Engineering Design Process"
+    },
+    {
+      "question": "Why do engineers test their designs?",
+      "options": ["To find problems and improve them", "To waste time", "To make them look nice", "Testing is optional"],
+      "correct": 0,
+      "explanation": "Testing reveals flaws and weaknesses so engineers can improve their designs before final production.",
+      "difficulty": 1,
+      "topic": "Engineering Design Process"
+    },
+    {
+      "question": "What is coding used for?",
+      "options": ["Giving computers instructions", "Drawing pictures only", "Playing music only", "Writing stories only"],
+      "correct": 0,
+      "explanation": "Coding (programming) provides step-by-step instructions that tell computers what to do.",
+      "difficulty": 1,
+      "topic": "Computer Science"
+    },
+    {
+      "question": "What shape makes structures strongest?",
+      "options": ["Triangles", "Circles", "Squares", "Rectangles"],
+      "correct": 0,
+      "explanation": "Triangles distribute force evenly and can't be deformed without breaking a side, making them structurally strong.",
+      "difficulty": 2,
+      "topic": "Structural Engineering"
+    },
+    {
+      "question": "What is the purpose of brainstorming?",
+      "options": ["Generate many ideas", "Pick only the first idea", "Avoid thinking", "Copy others' ideas"],
+      "correct": 0,
+      "explanation": "Brainstorming encourages generating many ideas without judgment, which can then be evaluated and refined.",
+      "difficulty": 1,
+      "topic": "Engineering Design Process"
+    },
+    {
+      "question": "What does 'iterate' mean in engineering?",
+      "options": ["Repeat and improve a design", "Give up", "Start something completely new", "Copy exactly"],
+      "correct": 0,
+      "explanation": "Iteration means making repeated improvements to a design based on testing and feedback.",
+      "difficulty": 2,
+      "topic": "Engineering Design Process"
+    },
+    {
+      "question": "What is a constraint in engineering?",
+      "options": ["A limitation to work within", "A reward", "An unlimited budget", "A type of material"],
+      "correct": 0,
+      "explanation": "Constraints are limits like budget, time, materials, or size that engineers must work within.",
+      "difficulty": 2,
+      "topic": "Engineering Design Process"
+    },
+    {
+      "question": "Why is teamwork important in STEM?",
+      "options": ["Different skills and perspectives improve solutions", "To have someone to blame", "It's not important", "To do less work"],
+      "correct": 0,
+      "explanation": "Teams combine diverse skills, knowledge, and viewpoints to create better solutions than one person alone.",
+      "difficulty": 1,
+      "topic": "STEM Skills"
+    },
+    {
+      "question": "What is robotics?",
+      "options": ["Building and programming robots", "Study of rocks", "Growing plants", "Weather science"],
+      "correct": 0,
+      "explanation": "Robotics combines engineering and programming to design, build, and operate robots.",
+      "difficulty": 1,
+      "topic": "Robotics"
+    },
+    {
+      "question": "What is an algorithm?",
+      "options": ["A set of step-by-step instructions", "A type of computer", "A math formula", "A programming language"],
+      "correct": 0,
+      "explanation": "An algorithm is a sequence of instructions or rules to follow to complete a task or solve a problem.",
+      "difficulty": 2,
+      "topic": "Computer Science"
+    },
+    {
+      "question": "What does a sensor do?",
+      "options": ["Detects and measures things in the environment", "Makes noise", "Displays images", "Stores data"],
+      "correct": 0,
+      "explanation": "Sensors detect changes like temperature, light, motion, or pressure and convert them to signals.",
+      "difficulty": 1,
+      "topic": "Electronics"
+    },
+    {
+      "question": "What is the scientific method?",
+      "options": ["A process to answer questions through experiments", "A type of math", "A laboratory tool", "A computer program"],
+      "correct": 0,
+      "explanation": "The scientific method is a systematic approach: question, hypothesis, experiment, analyze, conclude.",
+      "difficulty": 1,
+      "topic": "Scientific Process"
+    },
+    {
+      "question": "What is renewable energy?",
+      "options": ["Energy from sources that won't run out", "Energy from coal", "Energy from oil", "Energy from natural gas"],
+      "correct": 0,
+      "explanation": "Renewable energy comes from naturally replenishing sources like solar, wind, and hydropower.",
+      "difficulty": 1,
+      "topic": "Energy and Environment"
+    },
+    {
+      "question": "What is a variable in coding?",
+      "options": ["A container that stores data", "A type of loop", "A keyboard", "A monitor"],
+      "correct": 0,
+      "explanation": "Variables store information (like numbers or text) that can change or be used in a program.",
+      "difficulty": 2,
+      "topic": "Computer Science"
+    },
+    {
+      "question": "What makes a bridge able to hold weight?",
+      "options": ["Its design and materials", "Its color", "Its location", "Its name"],
+      "correct": 0,
+      "explanation": "Bridge strength comes from structural design (like trusses) and material properties (like steel's strength).",
+      "difficulty": 1,
+      "topic": "Structural Engineering"
+    },
+    {
+      "question": "What is a circuit?",
+      "options": ["A path for electricity to flow", "A type of battery", "A computer program", "A measurement tool"],
+      "correct": 0,
+      "explanation": "An electrical circuit is a complete loop through which electric current can flow.",
+      "difficulty": 1,
+      "topic": "Electronics"
+    },
+    {
+      "question": "What is 3D printing used for?",
+      "options": ["Creating physical objects from digital designs", "Printing on paper", "Taking photographs", "Scanning documents"],
+      "correct": 0,
+      "explanation": "3D printing builds objects layer by layer from materials like plastic, based on computer designs.",
+      "difficulty": 1,
+      "topic": "Manufacturing"
+    },
+    {
+      "question": "What does 'debug' mean in programming?",
+      "options": ["Find and fix errors in code", "Add new features", "Delete a program", "Make code run faster"],
+      "correct": 0,
+      "explanation": "Debugging is the process of finding and fixing mistakes (bugs) that cause programs to work incorrectly.",
+      "difficulty": 2,
+      "topic": "Computer Science"
+    },
+    {
+      "question": "What is the purpose of a gear?",
+      "options": ["Transfer motion and change speed/force", "Hold things together", "Measure distance", "Store energy"],
+      "correct": 0,
+      "explanation": "Gears are toothed wheels that mesh together to transfer rotation, and can change speed or force.",
+      "difficulty": 2,
+      "topic": "Mechanical Engineering"
+    },
+    {
+      "question": "What is solar energy?",
+      "options": ["Energy from the sun", "Energy from water", "Energy from wind", "Energy from coal"],
+      "correct": 0,
+      "explanation": "Solar energy is captured from sunlight using solar panels and converted to electricity or heat.",
+      "difficulty": 1,
+      "topic": "Energy and Environment"
+    },
+    {
+      "question": "What is a loop in programming?",
+      "options": ["Code that repeats until a condition is met", "A type of variable", "A programming error", "A connection wire"],
+      "correct": 0,
+      "explanation": "Loops repeat a set of instructions multiple times, either a fixed number or until something changes.",
+      "difficulty": 2,
+      "topic": "Computer Science"
+    },
+    {
+      "question": "What is friction?",
+      "options": ["A force that resists motion between surfaces", "A type of energy", "A measurement", "A building material"],
+      "correct": 0,
+      "explanation": "Friction is the resistance force when two surfaces rub together, which can slow things down or provide grip.",
+      "difficulty": 2,
+      "topic": "Physics"
+    },
+    {
+      "question": "What does a microcontroller do?",
+      "options": ["Controls electronic devices with programmed instructions", "Measures temperature only", "Generates electricity", "Displays images"],
+      "correct": 0,
+      "explanation": "A microcontroller is a small computer that can be programmed to control devices (like in robots or appliances).",
+      "difficulty": 2,
+      "topic": "Electronics"
+    },
+    {
+      "question": "What is the criteria in an engineering challenge?",
+      "options": ["Requirements the solution must meet", "The budget only", "The timeline only", "The team members"],
+      "correct": 0,
+      "explanation": "Criteria are the requirements or goals that a successful design must achieve.",
+      "difficulty": 2,
+      "topic": "Engineering Design Process"
+    },
+    {
+      "question": "What is gravity?",
+      "options": ["A force that pulls objects toward each other", "A type of energy", "A gas", "A material"],
+      "correct": 0,
+      "explanation": "Gravity is the force of attraction between objects with mass. Earth's gravity pulls things toward its center.",
+      "difficulty": 1,
+      "topic": "Physics"
+    },
+    {
+      "question": "What is a simple machine?",
+      "options": ["A basic device that makes work easier", "A complex robot", "A computer", "A power plant"],
+      "correct": 0,
+      "explanation": "Simple machines (lever, wheel, pulley, inclined plane, wedge, screw) multiply force or change direction.",
+      "difficulty": 1,
+      "topic": "Mechanical Engineering"
+    },
+    {
+      "question": "What makes something 'technology'?",
+      "options": ["It's made by humans to solve problems", "It must be electronic", "It must be expensive", "It must be new"],
+      "correct": 0,
+      "explanation": "Technology is any tool or system created by humans to solve problems or meet needs, from wheels to computers.",
+      "difficulty": 1,
+      "topic": "Technology"
+    },
+    {
+      "question": "What is data?",
+      "options": ["Information collected and used", "A computer part", "A type of code", "An error message"],
+      "correct": 0,
+      "explanation": "Data is information (numbers, text, images) that can be collected, stored, and analyzed.",
+      "difficulty": 1,
+      "topic": "Computer Science"
+    },
+    {
+      "question": "Why do engineers keep detailed records of their work?",
+      "options": ["To learn from mistakes and share knowledge", "It's not important", "To waste time", "To confuse others"],
+      "correct": 0,
+      "explanation": "Documentation helps engineers remember what worked, learn from failures, and share knowledge with others.",
+      "difficulty": 1,
+      "topic": "Engineering Design Process"
+    }
+  ]
+}

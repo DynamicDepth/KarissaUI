@@ -1,0 +1,33 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "ui_theme.c"
+        "ui_screens.c"
+        "ui_home.c"
+        "ui_tank.c"
+        "ui_study.c"
+        "ui_games.c"
+        "ui_calendar.c"
+        "study_quiz.c"
+        "bible.c"
+        "games.c"
+        "calendar.c"
+        "sensors.c"
+        "sdcard.c"
+        "content_loader.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        esp_lcd
+        esp_lcd_touch
+        esp_lcd_touch_gt911
+        lvgl
+        esp_timer
+        esp_wifi
+        esp_netif
+        lwip
+        nvs_flash
+        driver
+        fatfs
+        json
+)

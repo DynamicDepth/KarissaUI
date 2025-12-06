@@ -1,0 +1,247 @@
+{
+  "subject": "Math",
+  "grade": 6,
+  "standards": "Missouri Learning Standards - Grade 6 Mathematics",
+  "questions": [
+    {
+      "question": "What is the ratio of 15 to 5 in simplest form?",
+      "options": ["3:1", "5:1", "15:5", "1:3"],
+      "correct": 0,
+      "explanation": "To simplify 15:5, divide both numbers by their GCF (5). 15÷5=3, 5÷5=1, so the ratio is 3:1.",
+      "difficulty": 1,
+      "topic": "Ratios and Proportional Relationships"
+    },
+    {
+      "question": "Which fraction is equivalent to 0.625?",
+      "options": ["5/8", "3/4", "2/3", "1/2"],
+      "correct": 0,
+      "explanation": "0.625 = 625/1000. Simplify by dividing by 125: 625÷125=5, 1000÷125=8. So 0.625 = 5/8.",
+      "difficulty": 2,
+      "topic": "The Number System"
+    },
+    {
+      "question": "What is the value of 4 + 3 × 5?",
+      "options": ["35", "19", "23", "32"],
+      "correct": 1,
+      "explanation": "Using order of operations (PEMDAS), multiply first: 3×5=15, then add: 4+15=19.",
+      "difficulty": 1,
+      "topic": "Expressions and Equations"
+    },
+    {
+      "question": "A rectangle has a length of 12 cm and width of 7 cm. What is its area?",
+      "options": ["84 sq cm", "38 sq cm", "19 sq cm", "72 sq cm"],
+      "correct": 0,
+      "explanation": "Area of a rectangle = length × width = 12 × 7 = 84 square centimeters.",
+      "difficulty": 1,
+      "topic": "Geometry"
+    },
+    {
+      "question": "Find the mean of these numbers: 12, 15, 18, 21, 24",
+      "options": ["15", "18", "20", "21"],
+      "correct": 1,
+      "explanation": "Mean = sum ÷ count = (12+15+18+21+24) ÷ 5 = 90 ÷ 5 = 18.",
+      "difficulty": 1,
+      "topic": "Statistics and Probability"
+    },
+    {
+      "question": "What is -8 + 5?",
+      "options": ["-3", "3", "-13", "13"],
+      "correct": 0,
+      "explanation": "When adding a positive to a negative, subtract and keep the sign of the larger absolute value. 8-5=3, and 8>5 so the answer is -3.",
+      "difficulty": 1,
+      "topic": "The Number System"
+    },
+    {
+      "question": "Solve for x: x + 7 = 15",
+      "options": ["8", "22", "7", "9"],
+      "correct": 0,
+      "explanation": "To solve, subtract 7 from both sides: x + 7 - 7 = 15 - 7, so x = 8.",
+      "difficulty": 1,
+      "topic": "Expressions and Equations"
+    },
+    {
+      "question": "What is 30% of 80?",
+      "options": ["24", "30", "20", "32"],
+      "correct": 0,
+      "explanation": "30% = 0.30. Multiply: 0.30 × 80 = 24.",
+      "difficulty": 2,
+      "topic": "Ratios and Proportional Relationships"
+    },
+    {
+      "question": "What is the volume of a cube with sides of 4 cm?",
+      "options": ["64 cubic cm", "16 cubic cm", "48 cubic cm", "12 cubic cm"],
+      "correct": 0,
+      "explanation": "Volume of a cube = side³ = 4³ = 4 × 4 × 4 = 64 cubic centimeters.",
+      "difficulty": 2,
+      "topic": "Geometry"
+    },
+    {
+      "question": "Which inequality represents 'a number is greater than or equal to 5'?",
+      "options": ["x ≥ 5", "x > 5", "x ≤ 5", "x < 5"],
+      "correct": 0,
+      "explanation": "The symbol ≥ means 'greater than or equal to', which matches the phrase exactly.",
+      "difficulty": 2,
+      "topic": "Expressions and Equations"
+    },
+    {
+      "question": "What is the median of: 3, 7, 9, 12, 15?",
+      "options": ["7", "9", "10", "12"],
+      "correct": 1,
+      "explanation": "The median is the middle number when arranged in order. With 5 numbers, the 3rd number (9) is the median.",
+      "difficulty": 1,
+      "topic": "Statistics and Probability"
+    },
+    {
+      "question": "Simplify: 2(3x + 4)",
+      "options": ["6x + 8", "5x + 6", "6x + 4", "3x + 8"],
+      "correct": 0,
+      "explanation": "Use the distributive property: 2×3x + 2×4 = 6x + 8.",
+      "difficulty": 2,
+      "topic": "Expressions and Equations"
+    },
+    {
+      "question": "If 3/4 of a number is 24, what is the number?",
+      "options": ["32", "18", "28", "36"],
+      "correct": 0,
+      "explanation": "If 3/4 × n = 24, then n = 24 ÷ 3/4 = 24 × 4/3 = 32.",
+      "difficulty": 2,
+      "topic": "Ratios and Proportional Relationships"
+    },
+    {
+      "question": "What is the absolute value of -12?",
+      "options": ["12", "-12", "0", "1"],
+      "correct": 0,
+      "explanation": "Absolute value is the distance from zero, always positive. |-12| = 12.",
+      "difficulty": 1,
+      "topic": "The Number System"
+    },
+    {
+      "question": "A triangle has angles of 45° and 65°. What is the third angle?",
+      "options": ["70°", "80°", "60°", "90°"],
+      "correct": 0,
+      "explanation": "All angles in a triangle sum to 180°. 180 - 45 - 65 = 70°.",
+      "difficulty": 2,
+      "topic": "Geometry"
+    },
+    {
+      "question": "What is 2/3 + 1/4?",
+      "options": ["11/12", "3/7", "5/7", "8/12"],
+      "correct": 0,
+      "explanation": "Find common denominator (12): 2/3 = 8/12, 1/4 = 3/12. Add: 8/12 + 3/12 = 11/12.",
+      "difficulty": 2,
+      "topic": "The Number System"
+    },
+    {
+      "question": "The ratio of boys to girls in a class is 3:4. If there are 12 boys, how many girls are there?",
+      "options": ["16", "9", "15", "14"],
+      "correct": 0,
+      "explanation": "3:4 = 12:x. Since 12÷3=4, multiply 4×4=16 girls.",
+      "difficulty": 2,
+      "topic": "Ratios and Proportional Relationships"
+    },
+    {
+      "question": "What is the greatest common factor (GCF) of 24 and 36?",
+      "options": ["12", "6", "4", "8"],
+      "correct": 0,
+      "explanation": "Factors of 24: 1,2,3,4,6,8,12,24. Factors of 36: 1,2,3,4,6,9,12,18,36. GCF = 12.",
+      "difficulty": 2,
+      "topic": "The Number System"
+    },
+    {
+      "question": "Evaluate: 5² - 3²",
+      "options": ["16", "4", "8", "2"],
+      "correct": 0,
+      "explanation": "5² = 25, 3² = 9. 25 - 9 = 16.",
+      "difficulty": 1,
+      "topic": "Expressions and Equations"
+    },
+    {
+      "question": "A store has a 20% off sale. What is the sale price of a $45 item?",
+      "options": ["$36", "$25", "$40", "$9"],
+      "correct": 0,
+      "explanation": "20% of $45 = 0.20 × 45 = $9 discount. Sale price = $45 - $9 = $36.",
+      "difficulty": 2,
+      "topic": "Ratios and Proportional Relationships"
+    },
+    {
+      "question": "What is the perimeter of a square with sides of 9 cm?",
+      "options": ["36 cm", "81 cm", "18 cm", "27 cm"],
+      "correct": 0,
+      "explanation": "Perimeter of a square = 4 × side = 4 × 9 = 36 cm.",
+      "difficulty": 1,
+      "topic": "Geometry"
+    },
+    {
+      "question": "Order from least to greatest: -3, 1, -5, 0, 2",
+      "options": ["-5, -3, 0, 1, 2", "-3, -5, 0, 1, 2", "0, 1, 2, -3, -5", "2, 1, 0, -3, -5"],
+      "correct": 0,
+      "explanation": "On a number line, -5 is furthest left, then -3, 0, 1, and 2 is furthest right.",
+      "difficulty": 1,
+      "topic": "The Number System"
+    },
+    {
+      "question": "What is the mode of: 4, 7, 4, 9, 4, 8, 7?",
+      "options": ["4", "7", "6", "8"],
+      "correct": 0,
+      "explanation": "Mode is the most frequent number. 4 appears 3 times, more than any other number.",
+      "difficulty": 1,
+      "topic": "Statistics and Probability"
+    },
+    {
+      "question": "Solve: 2x - 5 = 11",
+      "options": ["8", "3", "16", "6"],
+      "correct": 0,
+      "explanation": "Add 5 to both sides: 2x = 16. Divide by 2: x = 8.",
+      "difficulty": 2,
+      "topic": "Expressions and Equations"
+    },
+    {
+      "question": "What fraction of an hour is 45 minutes?",
+      "options": ["3/4", "2/3", "1/2", "4/5"],
+      "correct": 0,
+      "explanation": "45 minutes out of 60 minutes = 45/60 = 3/4 (simplified by dividing by 15).",
+      "difficulty": 1,
+      "topic": "Ratios and Proportional Relationships"
+    },
+    {
+      "question": "What is the least common multiple (LCM) of 4 and 6?",
+      "options": ["12", "24", "2", "6"],
+      "correct": 0,
+      "explanation": "Multiples of 4: 4,8,12,16... Multiples of 6: 6,12,18... The smallest common multiple is 12.",
+      "difficulty": 2,
+      "topic": "The Number System"
+    },
+    {
+      "question": "A coordinate plane shows point A at (3, -2). In which quadrant is point A?",
+      "options": ["Quadrant IV", "Quadrant I", "Quadrant II", "Quadrant III"],
+      "correct": 0,
+      "explanation": "Positive x and negative y means Quadrant IV (bottom right).",
+      "difficulty": 2,
+      "topic": "Geometry"
+    },
+    {
+      "question": "What is 3/5 as a decimal?",
+      "options": ["0.6", "0.35", "0.53", "0.75"],
+      "correct": 0,
+      "explanation": "Divide 3 by 5: 3 ÷ 5 = 0.6.",
+      "difficulty": 1,
+      "topic": "The Number System"
+    },
+    {
+      "question": "Evaluate: 4 + 2³",
+      "options": ["12", "18", "64", "14"],
+      "correct": 0,
+      "explanation": "2³ = 2×2×2 = 8. Then 4 + 8 = 12.",
+      "difficulty": 1,
+      "topic": "Expressions and Equations"
+    },
+    {
+      "question": "The range of a data set is 15. If the minimum value is 8, what is the maximum?",
+      "options": ["23", "7", "15", "12"],
+      "correct": 0,
+      "explanation": "Range = maximum - minimum. So maximum = range + minimum = 15 + 8 = 23.",
+      "difficulty": 2,
+      "topic": "Statistics and Probability"
+    }
+  ]
+}

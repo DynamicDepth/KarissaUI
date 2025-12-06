@@ -1,0 +1,247 @@
+{
+  "subject": "History",
+  "grade": 6,
+  "standards": "Missouri Learning Standards - Grade 6 Social Studies",
+  "questions": [
+    {
+      "question": "Which river was essential to ancient Egyptian civilization?",
+      "options": ["Nile River", "Amazon River", "Mississippi River", "Yangtze River"],
+      "correct": 0,
+      "explanation": "The Nile River provided water for farming, transportation, and drinking in the desert region of Egypt.",
+      "difficulty": 1,
+      "topic": "Ancient Civilizations"
+    },
+    {
+      "question": "What are the seven continents?",
+      "options": ["Large land masses on Earth", "The seven oceans", "Types of countries", "Mountain ranges"],
+      "correct": 0,
+      "explanation": "The seven continents are Africa, Antarctica, Asia, Australia, Europe, North America, and South America.",
+      "difficulty": 1,
+      "topic": "Geography"
+    },
+    {
+      "question": "Who were the Pilgrims?",
+      "options": ["English settlers seeking religious freedom", "Native American tribes", "Spanish explorers", "French traders"],
+      "correct": 0,
+      "explanation": "The Pilgrims were English settlers who came to America on the Mayflower in 1620 seeking religious freedom.",
+      "difficulty": 1,
+      "topic": "Early American History"
+    },
+    {
+      "question": "What is a democracy?",
+      "options": ["Government by the people", "Rule by a king", "Rule by military", "No government"],
+      "correct": 0,
+      "explanation": "Democracy is a form of government where citizens vote and participate in making decisions.",
+      "difficulty": 1,
+      "topic": "Government"
+    },
+    {
+      "question": "Which ancient civilization built the Great Pyramids?",
+      "options": ["Egyptians", "Romans", "Greeks", "Chinese"],
+      "correct": 0,
+      "explanation": "The ancient Egyptians built the pyramids as tombs for their pharaohs over 4,500 years ago.",
+      "difficulty": 1,
+      "topic": "Ancient Civilizations"
+    },
+    {
+      "question": "What ocean borders the east coast of the United States?",
+      "options": ["Atlantic Ocean", "Pacific Ocean", "Indian Ocean", "Arctic Ocean"],
+      "correct": 0,
+      "explanation": "The Atlantic Ocean lies along the entire eastern seaboard of the United States.",
+      "difficulty": 1,
+      "topic": "Geography"
+    },
+    {
+      "question": "What is the capital of the United States?",
+      "options": ["Washington D.C.", "New York City", "Los Angeles", "Chicago"],
+      "correct": 0,
+      "explanation": "Washington D.C. has been the capital since 1800 and is home to the federal government.",
+      "difficulty": 1,
+      "topic": "US Geography"
+    },
+    {
+      "question": "Which document begins with 'We the People'?",
+      "options": ["The Constitution", "Declaration of Independence", "Bill of Rights", "Mayflower Compact"],
+      "correct": 0,
+      "explanation": "The U.S. Constitution begins with 'We the People,' showing that government power comes from citizens.",
+      "difficulty": 2,
+      "topic": "Early American History"
+    },
+    {
+      "question": "Ancient Greece is known for developing which form of government?",
+      "options": ["Democracy", "Monarchy", "Dictatorship", "Feudalism"],
+      "correct": 0,
+      "explanation": "Athens, Greece developed the first democracy around 500 BCE, where citizens voted on laws.",
+      "difficulty": 2,
+      "topic": "Ancient Civilizations"
+    },
+    {
+      "question": "What are latitude and longitude used for?",
+      "options": ["Finding locations on Earth", "Measuring time", "Calculating distance", "Measuring temperature"],
+      "correct": 0,
+      "explanation": "Latitude and longitude are imaginary lines that form a grid system for locating any place on Earth.",
+      "difficulty": 2,
+      "topic": "Geography"
+    },
+    {
+      "question": "What civilization built the Colosseum?",
+      "options": ["Romans", "Greeks", "Egyptians", "Chinese"],
+      "correct": 0,
+      "explanation": "The Romans built the Colosseum in Rome around 80 CE as an arena for gladiator contests.",
+      "difficulty": 1,
+      "topic": "Ancient Civilizations"
+    },
+    {
+      "question": "Which explorer is credited with 'discovering' America in 1492?",
+      "options": ["Christopher Columbus", "Leif Erikson", "Marco Polo", "Ferdinand Magellan"],
+      "correct": 0,
+      "explanation": "Columbus landed in the Caribbean in 1492, though Vikings had reached North America centuries earlier.",
+      "difficulty": 1,
+      "topic": "Exploration"
+    },
+    {
+      "question": "What is the equator?",
+      "options": ["An imaginary line dividing Earth into northern and southern halves", "A type of climate", "A mountain range", "An ocean current"],
+      "correct": 0,
+      "explanation": "The equator is 0° latitude, circling Earth at its widest point, dividing it into hemispheres.",
+      "difficulty": 1,
+      "topic": "Geography"
+    },
+    {
+      "question": "What ancient civilization developed hieroglyphics?",
+      "options": ["Egyptians", "Greeks", "Romans", "Chinese"],
+      "correct": 0,
+      "explanation": "Ancient Egyptians created hieroglyphics, a writing system using pictures and symbols.",
+      "difficulty": 1,
+      "topic": "Ancient Civilizations"
+    },
+    {
+      "question": "What was the Mayflower?",
+      "options": ["The ship that brought Pilgrims to America", "A type of flower", "An ancient building", "A peace treaty"],
+      "correct": 0,
+      "explanation": "The Mayflower was the ship that carried 102 Pilgrims from England to Plymouth in 1620.",
+      "difficulty": 1,
+      "topic": "Early American History"
+    },
+    {
+      "question": "What are the three branches of the U.S. government?",
+      "options": ["Executive, Legislative, Judicial", "President, Congress, Military", "Federal, State, Local", "Senate, House, Cabinet"],
+      "correct": 0,
+      "explanation": "The three branches are Executive (President), Legislative (Congress), and Judicial (Courts).",
+      "difficulty": 2,
+      "topic": "Government"
+    },
+    {
+      "question": "What continent is Egypt located on?",
+      "options": ["Africa", "Asia", "Europe", "South America"],
+      "correct": 0,
+      "explanation": "Egypt is located in the northeastern corner of Africa, though it's often associated with the Middle East.",
+      "difficulty": 1,
+      "topic": "Geography"
+    },
+    {
+      "question": "What civilization invented paper?",
+      "options": ["Chinese", "Egyptians", "Greeks", "Romans"],
+      "correct": 0,
+      "explanation": "The Chinese invented paper around 100 CE, though Egyptians used papyrus (a different material) earlier.",
+      "difficulty": 2,
+      "topic": "Ancient Civilizations"
+    },
+    {
+      "question": "What is the Bill of Rights?",
+      "options": ["The first 10 amendments to the Constitution", "A declaration of war", "A trade agreement", "A list of taxes"],
+      "correct": 0,
+      "explanation": "The Bill of Rights (1791) guarantees freedoms like speech, religion, and the right to a fair trial.",
+      "difficulty": 2,
+      "topic": "Early American History"
+    },
+    {
+      "question": "What is a peninsula?",
+      "options": ["Land surrounded by water on three sides", "An island", "A mountain", "A desert"],
+      "correct": 0,
+      "explanation": "A peninsula is land that juts out into water, connected to the mainland on one side (like Florida).",
+      "difficulty": 1,
+      "topic": "Geography"
+    },
+    {
+      "question": "Which ancient civilization built the Parthenon?",
+      "options": ["Greeks", "Romans", "Egyptians", "Persians"],
+      "correct": 0,
+      "explanation": "The ancient Greeks built the Parthenon in Athens as a temple to the goddess Athena around 447 BCE.",
+      "difficulty": 2,
+      "topic": "Ancient Civilizations"
+    },
+    {
+      "question": "What was the Silk Road?",
+      "options": ["An ancient trade route between Asia and Europe", "A type of fabric", "A Roman highway", "A river in China"],
+      "correct": 0,
+      "explanation": "The Silk Road was a network of trade routes connecting China to the Mediterranean for over 1,400 years.",
+      "difficulty": 2,
+      "topic": "Ancient Civilizations"
+    },
+    {
+      "question": "What are natural resources?",
+      "options": ["Materials from nature that people use", "Man-made products", "Types of government", "Weather patterns"],
+      "correct": 0,
+      "explanation": "Natural resources are materials like water, minerals, forests, and oil that occur naturally and are useful to humans.",
+      "difficulty": 1,
+      "topic": "Geography"
+    },
+    {
+      "question": "Who was the first President of the United States?",
+      "options": ["George Washington", "Abraham Lincoln", "Thomas Jefferson", "John Adams"],
+      "correct": 0,
+      "explanation": "George Washington served as the first President from 1789-1797 and is called the 'Father of His Country.'",
+      "difficulty": 1,
+      "topic": "Early American History"
+    },
+    {
+      "question": "What type of government did ancient Rome have before becoming an empire?",
+      "options": ["Republic", "Democracy", "Monarchy", "Dictatorship"],
+      "correct": 0,
+      "explanation": "Rome was a republic (509-27 BCE) where elected officials represented citizens, before becoming an empire.",
+      "difficulty": 2,
+      "topic": "Ancient Civilizations"
+    },
+    {
+      "question": "What is the Prime Meridian?",
+      "options": ["0° longitude, dividing East and West", "0° latitude, the equator", "The International Date Line", "A mountain range"],
+      "correct": 0,
+      "explanation": "The Prime Meridian (0° longitude) runs through Greenwich, England, dividing Earth into Eastern and Western hemispheres.",
+      "difficulty": 2,
+      "topic": "Geography"
+    },
+    {
+      "question": "What year did the Declaration of Independence get signed?",
+      "options": ["1776", "1789", "1812", "1620"],
+      "correct": 0,
+      "explanation": "The Declaration of Independence was adopted on July 4, 1776, declaring America's freedom from Britain.",
+      "difficulty": 1,
+      "topic": "Early American History"
+    },
+    {
+      "question": "What is a civilization?",
+      "options": ["A complex society with cities, government, and culture", "A small village", "A type of building", "A farming technique"],
+      "correct": 0,
+      "explanation": "A civilization is an advanced society with organized government, written language, cities, and specialized jobs.",
+      "difficulty": 1,
+      "topic": "Ancient Civilizations"
+    },
+    {
+      "question": "Which body of water separates Europe from Africa?",
+      "options": ["Mediterranean Sea", "Atlantic Ocean", "Pacific Ocean", "Red Sea"],
+      "correct": 0,
+      "explanation": "The Mediterranean Sea lies between southern Europe and northern Africa.",
+      "difficulty": 2,
+      "topic": "Geography"
+    },
+    {
+      "question": "What Native American group helped the Pilgrims survive their first winter?",
+      "options": ["Wampanoag", "Cherokee", "Sioux", "Apache"],
+      "correct": 0,
+      "explanation": "The Wampanoag people, including Squanto, taught the Pilgrims to grow crops and fish.",
+      "difficulty": 2,
+      "topic": "Early American History"
+    }
+  ]
+}

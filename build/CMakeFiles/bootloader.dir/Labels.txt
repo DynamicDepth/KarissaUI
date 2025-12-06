@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+C:/esp/karissa_ui/build/CMakeFiles/bootloader
+C:/esp/karissa_ui/build/CMakeFiles/bootloader.rule
+C:/esp/karissa_ui/build/CMakeFiles/bootloader-complete.rule
+C:/esp/karissa_ui/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+C:/esp/karissa_ui/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+C:/esp/karissa_ui/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+C:/esp/karissa_ui/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+C:/esp/karissa_ui/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+C:/esp/karissa_ui/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+C:/esp/karissa_ui/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

@@ -1,0 +1,69 @@
+Command: ninja flash
+[1/5] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\esp\karissa_ui\build\esp-idf\esptool_py && C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.5.1/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/esp/karissa_ui/build/partition_table/partition-table.bin C:/esp/karissa_ui/build/karissa_ui.bin"
+karissa_ui.bin binary size 0xb21e0 bytes. Smallest app partition is 0x400000 bytes. 0x34de20 bytes (83%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\esp\karissa_ui\build\bootloader\esp-idf\esptool_py && C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:/Espressif/frameworks/esp-idf-v5.5.1/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 C:/esp/karissa_ui/build/bootloader/bootloader.bin"
+Bootloader binary size 0x57e0 bytes. 0x2820 bytes (31%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Espressif\frameworks\esp-idf-v5.5.1\components\esptool_py && C:\Espressif\tools\cmake\3.30.2\bin\cmake.exe -D IDF_PATH=C:/Espressif/frameworks/esp-idf-v5.5.1 -D SERIAL_TOOL=C:/Espressif/python_env/idf5.5_py3.11_env/Scripts/python.exe;;C:/Espressif/frameworks/esp-idf-v5.5.1/components/esptool_py/esptool/esptool.py;--chip;esp32s3 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -D WORKING_DIRECTORY=C:/esp/karissa_ui/build -P C:/Espressif/frameworks/esp-idf-v5.5.1/components/esptool_py/run_serial_tool.cmake"
+esptool.py --chip esp32s3 -p COM15 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 16MB 0x0 bootloader/bootloader.bin 0x10000 karissa_ui.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.10.0
+Serial port COM15
+Connecting....
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+MAC: 50:78:7d:14:e9:40
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00010000 to 0x000c2fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 22496 bytes to 14272...
+Writing at 0x00000000... (100 %)
+Wrote 22496 bytes (14272 compressed) at 0x00000000 in 0.4 seconds (effective 405.0 kbit/s)...
+Hash of data verified.
+Compressed 729568 bytes to 443230...
+Writing at 0x00010000... (3 %)
+Writing at 0x0001b41e... (7 %)
+Writing at 0x00025aa6... (10 %)
+Writing at 0x0002dc14... (14 %)
+Writing at 0x00038028... (17 %)
+Writing at 0x0004222a... (21 %)
+Writing at 0x00047978... (25 %)
+Writing at 0x0004d497... (28 %)
+Writing at 0x00052519... (32 %)
+Writing at 0x00057cd2... (35 %)
+Writing at 0x0005d527... (39 %)
+Writing at 0x00062677... (42 %)
+Writing at 0x00067810... (46 %)
+Writing at 0x0006cafa... (50 %)
+Writing at 0x00071cb2... (53 %)
+Writing at 0x0007821b... (57 %)
+Writing at 0x0007d17a... (60 %)
+Writing at 0x0008234c... (64 %)
+Writing at 0x00087db4... (67 %)
+Writing at 0x0008d587... (71 %)
+Writing at 0x0009311a... (75 %)
+Writing at 0x000992ed... (78 %)
+Writing at 0x000a3738... (82 %)
+Writing at 0x000a97be... (85 %)
+Writing at 0x000b0702... (89 %)
+Writing at 0x000b5eac... (92 %)
+Writing at 0x000bba55... (96 %)
+Writing at 0x000c1d8f... (100 %)
+Wrote 729568 bytes (443230 compressed) at 0x00010000 in 9.9 seconds (effective 588.3 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 105...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (105 compressed) at 0x00008000 in 0.0 seconds (effective 944.1 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

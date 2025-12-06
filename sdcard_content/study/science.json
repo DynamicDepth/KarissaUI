@@ -1,0 +1,247 @@
+{
+  "subject": "Science",
+  "grade": 6,
+  "standards": "Missouri Learning Standards - Grade 6 Science",
+  "questions": [
+    {
+      "question": "What is the role of a producer in an ecosystem?",
+      "options": ["Makes food using sunlight", "Eats other organisms", "Breaks down dead matter", "Hunts prey"],
+      "correct": 0,
+      "explanation": "Producers (like plants) use photosynthesis to convert sunlight into food, forming the base of food chains.",
+      "difficulty": 1,
+      "topic": "Ecosystems"
+    },
+    {
+      "question": "What molecule carries genetic information from parents to offspring?",
+      "options": ["DNA", "Water", "Protein", "Sugar"],
+      "correct": 0,
+      "explanation": "DNA (deoxyribonucleic acid) contains the genetic instructions for all living organisms.",
+      "difficulty": 1,
+      "topic": "Heredity"
+    },
+    {
+      "question": "What type of weather front often brings thunderstorms and heavy rain?",
+      "options": ["Cold front", "Warm front", "Stationary front", "Occluded front"],
+      "correct": 0,
+      "explanation": "Cold fronts push warm air up quickly, causing rapid condensation and often producing thunderstorms.",
+      "difficulty": 2,
+      "topic": "Weather and Climate"
+    },
+    {
+      "question": "What are the three states of matter?",
+      "options": ["Solid, liquid, gas", "Hot, cold, warm", "Big, small, medium", "Light, heavy, medium"],
+      "correct": 0,
+      "explanation": "Matter exists in three common states: solid (fixed shape), liquid (takes container shape), and gas (fills all available space).",
+      "difficulty": 1,
+      "topic": "Matter and Chemistry"
+    },
+    {
+      "question": "What layer of Earth do humans live on?",
+      "options": ["Crust", "Mantle", "Outer core", "Inner core"],
+      "correct": 0,
+      "explanation": "The crust is Earth's thin outer layer where all life exists. It's only about 5-70 km thick.",
+      "difficulty": 1,
+      "topic": "Earth's Structure"
+    },
+    {
+      "question": "Ball pythons are ectothermic (cold-blooded). What does this mean?",
+      "options": ["Body temperature matches surroundings", "They are always cold", "They produce their own heat", "They only live in cold places"],
+      "correct": 0,
+      "explanation": "Ectothermic animals cannot regulate their own body temperature internally - they rely on external heat sources.",
+      "difficulty": 2,
+      "topic": "Animal Biology"
+    },
+    {
+      "question": "What do decomposers do in an ecosystem?",
+      "options": ["Break down dead organisms", "Hunt prey", "Make oxygen", "Produce food from sunlight"],
+      "correct": 0,
+      "explanation": "Decomposers (bacteria, fungi) break down dead matter, returning nutrients to the soil for producers to use.",
+      "difficulty": 1,
+      "topic": "Ecosystems"
+    },
+    {
+      "question": "What causes tectonic plates to move?",
+      "options": ["Heat from Earth's interior", "Wind", "Ocean currents", "The moon's gravity"],
+      "correct": 0,
+      "explanation": "Convection currents in the mantle, driven by heat from Earth's core, cause tectonic plates to move slowly.",
+      "difficulty": 2,
+      "topic": "Plate Tectonics"
+    },
+    {
+      "question": "What is a food web?",
+      "options": ["Connected food chains in an ecosystem", "A spider's web", "A type of fishing net", "A food storage method"],
+      "correct": 0,
+      "explanation": "A food web shows how multiple food chains connect and overlap in an ecosystem.",
+      "difficulty": 1,
+      "topic": "Ecosystems"
+    },
+    {
+      "question": "What is a dominant trait in genetics?",
+      "options": ["A trait that shows when present", "A weak trait", "A hidden trait", "A rare trait"],
+      "correct": 0,
+      "explanation": "A dominant trait will be expressed (visible) whenever the gene is present, even if only one copy exists.",
+      "difficulty": 2,
+      "topic": "Heredity"
+    },
+    {
+      "question": "What instrument measures air pressure?",
+      "options": ["Barometer", "Thermometer", "Anemometer", "Rain gauge"],
+      "correct": 0,
+      "explanation": "A barometer measures atmospheric pressure, which helps predict weather changes.",
+      "difficulty": 1,
+      "topic": "Weather and Climate"
+    },
+    {
+      "question": "What is the chemical formula for water?",
+      "options": ["H₂O", "CO₂", "O₂", "NaCl"],
+      "correct": 0,
+      "explanation": "Water is made of 2 hydrogen atoms and 1 oxygen atom, written as H₂O.",
+      "difficulty": 1,
+      "topic": "Matter and Chemistry"
+    },
+    {
+      "question": "What causes earthquakes?",
+      "options": ["Tectonic plate movement", "Strong winds", "Heavy rain", "Volcanic eruptions only"],
+      "correct": 0,
+      "explanation": "Earthquakes occur when tectonic plates suddenly slip past each other, releasing stored energy.",
+      "difficulty": 2,
+      "topic": "Plate Tectonics"
+    },
+    {
+      "question": "What is the water cycle?",
+      "options": ["Water moving through the environment", "Water spinning in a circle", "Rivers flowing downhill", "Fish swimming in water"],
+      "correct": 0,
+      "explanation": "The water cycle describes how water evaporates, condenses into clouds, and falls as precipitation continuously.",
+      "difficulty": 1,
+      "topic": "Weather and Climate"
+    },
+    {
+      "question": "What percentage of Earth's surface is covered by water?",
+      "options": ["About 71%", "About 50%", "About 30%", "About 90%"],
+      "correct": 0,
+      "explanation": "Approximately 71% of Earth's surface is covered by oceans and other water bodies.",
+      "difficulty": 2,
+      "topic": "Earth Science"
+    },
+    {
+      "question": "What is photosynthesis?",
+      "options": ["Plants making food from sunlight", "Animals eating plants", "Decomposition of dead matter", "Water evaporating"],
+      "correct": 0,
+      "explanation": "Photosynthesis is the process where plants use sunlight, water, and CO₂ to make glucose (food) and release oxygen.",
+      "difficulty": 1,
+      "topic": "Ecosystems"
+    },
+    {
+      "question": "What is an adaptation?",
+      "options": ["A trait that helps survival", "A type of food", "A weather pattern", "A rock formation"],
+      "correct": 0,
+      "explanation": "An adaptation is a physical or behavioral trait that helps an organism survive in its environment.",
+      "difficulty": 1,
+      "topic": "Evolution and Adaptation"
+    },
+    {
+      "question": "What gas do humans exhale that plants need?",
+      "options": ["Carbon dioxide", "Oxygen", "Nitrogen", "Hydrogen"],
+      "correct": 0,
+      "explanation": "Humans exhale CO₂, which plants use for photosynthesis. Plants release oxygen, which humans breathe.",
+      "difficulty": 1,
+      "topic": "Ecosystems"
+    },
+    {
+      "question": "What type of rock is formed from cooled lava or magma?",
+      "options": ["Igneous", "Sedimentary", "Metamorphic", "Limestone"],
+      "correct": 0,
+      "explanation": "Igneous rocks form when molten rock (magma or lava) cools and solidifies.",
+      "difficulty": 2,
+      "topic": "Earth Science"
+    },
+    {
+      "question": "What is the function of a cell membrane?",
+      "options": ["Controls what enters and exits the cell", "Produces energy", "Stores genetic information", "Makes proteins"],
+      "correct": 0,
+      "explanation": "The cell membrane is a selective barrier that controls the movement of substances into and out of the cell.",
+      "difficulty": 2,
+      "topic": "Cell Biology"
+    },
+    {
+      "question": "What type of energy transfer occurs when you touch a hot pan?",
+      "options": ["Conduction", "Convection", "Radiation", "Evaporation"],
+      "correct": 0,
+      "explanation": "Conduction is heat transfer through direct contact between objects.",
+      "difficulty": 2,
+      "topic": "Energy"
+    },
+    {
+      "question": "What is humidity?",
+      "options": ["Amount of water vapor in air", "Air temperature", "Wind speed", "Air pressure"],
+      "correct": 0,
+      "explanation": "Humidity measures how much water vapor (gaseous water) is present in the air.",
+      "difficulty": 1,
+      "topic": "Weather and Climate"
+    },
+    {
+      "question": "What is the largest organ in the human body?",
+      "options": ["Skin", "Liver", "Heart", "Brain"],
+      "correct": 0,
+      "explanation": "The skin is the largest organ, covering about 20 square feet in adults and protecting internal organs.",
+      "difficulty": 1,
+      "topic": "Human Biology"
+    },
+    {
+      "question": "What is a recessive trait?",
+      "options": ["Only shows with two copies of the gene", "Always visible", "The strongest trait", "A mutation"],
+      "correct": 0,
+      "explanation": "A recessive trait only appears when an organism has two copies of the recessive gene (one from each parent).",
+      "difficulty": 2,
+      "topic": "Heredity"
+    },
+    {
+      "question": "What is the ring of volcanoes around the Pacific Ocean called?",
+      "options": ["Ring of Fire", "Pacific Circle", "Volcano Belt", "Fire Zone"],
+      "correct": 0,
+      "explanation": "The Ring of Fire is an area with high volcanic and earthquake activity along the Pacific plate boundaries.",
+      "difficulty": 2,
+      "topic": "Plate Tectonics"
+    },
+    {
+      "question": "What happens to matter during a physical change?",
+      "options": ["It changes form but stays the same substance", "It becomes a new substance", "It disappears", "It doubles in size"],
+      "correct": 0,
+      "explanation": "Physical changes (like melting ice) change the form but not the chemical composition of matter.",
+      "difficulty": 2,
+      "topic": "Matter and Chemistry"
+    },
+    {
+      "question": "What is biodiversity?",
+      "options": ["Variety of life in an area", "One type of animal", "A type of pollution", "A weather pattern"],
+      "correct": 0,
+      "explanation": "Biodiversity refers to the variety of different species and ecosystems in an area or on Earth.",
+      "difficulty": 1,
+      "topic": "Ecosystems"
+    },
+    {
+      "question": "What is the primary source of energy for most ecosystems?",
+      "options": ["The Sun", "Volcanoes", "Wind", "Oceans"],
+      "correct": 0,
+      "explanation": "The Sun provides energy for photosynthesis, which is the foundation of most food chains.",
+      "difficulty": 1,
+      "topic": "Ecosystems"
+    },
+    {
+      "question": "What are the building blocks of proteins?",
+      "options": ["Amino acids", "Sugars", "Fats", "Vitamins"],
+      "correct": 0,
+      "explanation": "Proteins are made of chains of amino acids. DNA provides instructions for which amino acids to use.",
+      "difficulty": 2,
+      "topic": "Cell Biology"
+    },
+    {
+      "question": "What keeps snakes warm since they can't produce their own body heat?",
+      "options": ["Basking in sunlight or warm surfaces", "Eating hot food", "Running fast", "Growing fur"],
+      "correct": 0,
+      "explanation": "Snakes bask on warm rocks or under heat lamps to raise their body temperature since they're ectothermic.",
+      "difficulty": 1,
+      "topic": "Animal Biology"
+    }
+  ]
+}

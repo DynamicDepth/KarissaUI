@@ -1,0 +1,23 @@
+
+static void lvgl_touch_read_cb(lv_indev_drv_t *drv, lv_indev_data_t *data)
+{
+    esp_lcd_touch_handle_t tp = (esp_lcd_touch_handle_t)drv->user_data;
+
+    /* Read raw data from touch controller into internal buffer */
+    esp_lcd_touch_read_data(tp);
+
+    /* Use the new non-deprecated API */
+    esp_lcd_touch_point_data_t point_data[1];
+    uint8_t touch_cnt = 0;
+
+    if (esp_lcd_touch_get_data(tp, point_data, &touch_cnt, 1) == ESP_OK && touch_cnt > 0) {
+        /* Touch detected - report coordinates to LVGL */
+        data->point.x = point_data[0].x;
+        data->point.y = point_data[0].y;
+        data->state = LV_INDEV_STATE_PRESSED;
+    } else {
+        /* No touch detected */
+        data->state = LV_INDEV_STATE_RELEASED;
+    }
+}
+

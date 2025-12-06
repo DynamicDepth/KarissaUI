@@ -1,0 +1,2 @@
+source C:/esp/karissa_ui/build/bootloader/gdbinit/symbols
+source C:/esp/karissa_ui/build/bootloader/gdbinit/connect
